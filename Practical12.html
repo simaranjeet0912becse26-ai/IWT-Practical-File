@@ -1,20 +1,71 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Internal CSS</title>
+    <meta charset="UTF-8">
+    <title>Student Profile</title>
     <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+            background-color: #f0f4f8;
+        }
         h1 {
-            color: green;
+            color: blue;
             text-align: center;
         }
+        .profile {
+            background-color: white;
+            padding: 20px;
+            margin: 20px;
+            border: 2px solid lightblue;
+        }
+        #studentName {
+            color: green;
+        }
+        input[type="email"] {
+            border: 2px solid blue;
+            padding: 5px;
+        }
+        .profile p {
+            font-size: 18px;
+        }
         p {
-            color: blue;
-            font-size: 20px;
+            color: red;
+        }
+        .highlight {
+            color: purple;
+        }
+        #special {
+            color: darkgreen;
+        }
+        a:hover {
+            color: red;
         }
     </style>
 </head>
 <body>
-    <h1>Welcome to CSS</h1>
-    <p>This is internal CSS.</p>
+    <h1>Student Profile</h1>
+    <div class="profile">
+        <h2 id="studentName">Student Name: Simranjeet Kaur</h2>
+        <p>Course: Computer Science Engineering</p>
+        <p>University: Chitkara University</p>
+        <p class="highlight">
+            This paragraph uses a class selector.
+        </p>
+        <p id="special" class="highlight">
+            This paragraph demonstrates CSS specificity.
+        </p>
+        <h3>Contact Information</h3>
+        <label for="email">Email:</label>
+        <input type="email" id="email"
+               value="student@example.com">
+        <p>
+            Visit:
+            <a href="https://www.chitkara.edu.in/">
+                University Website
+            </a>
+        </p>
+    </div>
 </body>
 </html>
+
