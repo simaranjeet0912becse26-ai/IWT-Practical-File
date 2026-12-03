@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Animation</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightyellow;
+        }
+        h1 {
+            color: navy;
+        }
+      
+        .card {
+            width: 200px;
+            padding: 20px;
+            background: lightblue;
+            transition: 0.5s;
+        }
+        .card:hover {
+            transform: scale(1.1);
+        }
+       
+        button {
+            padding: 10px;
+            background: lightgray;
+            transition: 0.5s;
+        }
+        button:hover {
+            background: lightgreen;
+            transform: rotate(5deg);
+        }
+       
+        img {
+            width: 100px;
+            transition: 0.5s;
+        }
+        img:hover {
+            transform: rotate(10deg);
+        }
+   
+        .ball {
+            width: 50px;
+            height: 50px;
+            background: orange;
+            border-radius: 50%;
+            animation: move 2s infinite;
+        }
+        @keyframes move {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(100px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Animation</h1>
+    <div class="card">
+        <h2>Course Card</h2>
+        <p>Learn Web Development</p>
+        <img src="https://placehold.co/100x100" alt="Course Image">
+      <br><br>
+        <button>Click Me</button>
+    </div>
+    <h2>Moving Ball</h2>
+    <div class="ball"></div>
+</body>
+</html>
