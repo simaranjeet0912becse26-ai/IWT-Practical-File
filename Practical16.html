@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Notices</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightyellow;
+            padding: 20px;
+        }
+        h1 {
+            color: navy;
+       }
+        a:hover {
+            color: red;
+        }
+        button:hover {
+            background-color: lightblue;
+        }
+        button:focus {
+            outline: 2px solid orange;
+        }
+        li:first-child {
+            font-weight: bold;
+            color: green;
+        }
+        /* Pseudo-elements */
+        .notice::before {
+            content: "Note: ";
+            color: red;
+            font-weight: bold;
+        }
+        .notice::after {
+            content: " !";
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <h1>College Notices</h1>
+    <h2>Latest updates</h2>
+    <ul>
+        <li>Registration is open</li>
+        <li>Workshop next week</li>
+        <li>Annual function soon</li>
+    </ul>
+    <p class="notice">Submit your form on time</p>
+    <a href="#more">Read More</a>
+    <br><br>
+    <button>Click Me</button>
+</body>
+</html>
